@@ -1,0 +1,4 @@
+# Criado em 01/12/2026 a pedido do Brayan: arquivos pesados fora do Git.
+# Versões antigas de artes e vídeos ficam só no computador.
+Agentes/*/Artes/versoes-antigas/
+Agentes/*/Artes/*.mp4

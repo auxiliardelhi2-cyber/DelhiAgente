@@ -60,6 +60,7 @@ Direção em desenvolvimento, com caráter oriental, natural e premium.
 - **Tons naturais e terrosos:** organicidade, ingredientes e autenticidade.
 - **Tons claros e neutros:** leveza e destaque aos produtos.
 - Apenas o laranja tem código confirmado. Códigos das demais cores: [PENDENTE DE VALIDAÇÃO]
+- **Nas artes das redes** (padrão "modelo Ghee", aprovado pelo Brayan em 13/11/2026): fundo claro e neutro, palavra de destaque em **cobre**, títulos em **marrom escuro** e cobre, traço laranja #FC7D44. Dourado sobre o texto foi reprovado (13/11/2026). Regras completas em `Agentes/DelhiAgente-Marketing/regras-de-arte.md`.
 
 **Elementos visuais:**
 - Referências à arquitetura e à cultura indiana.
@@ -74,7 +75,7 @@ Direção em desenvolvimento, com caráter oriental, natural e premium.
 
 **Pendências:**
 - Logotipo (arquivos e regras de uso): [PENDENTE DE VALIDAÇÃO]
-- Tipografia oficial: [PENDENTE DE VALIDAÇÃO]. Não há família confirmada; a escolha deve priorizar legibilidade, sofisticação e consistência.
+- Tipografia oficial da marca (site, embalagens): [PENDENTE DE VALIDAÇÃO]. **Nas artes das redes**, o padrão aprovado é **Lora SemiBold** nos títulos e **Poppins Medium** no texto de apoio (Brayan, 13/11/2026).
 - Manual de marca formal: [PENDENTE DE VALIDAÇÃO]
 
 ## Delhi e Delhi Ayurveda

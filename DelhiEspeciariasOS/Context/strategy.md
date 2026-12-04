@@ -80,8 +80,12 @@ Três grupos de produtos:
 
 A estratégia busca equilibrar variedade, competitividade, diferenciação e rentabilidade. Ações usadas: kits, combos, descontos no Pix, parcelamento e promoções pontuais.
 
+**Quem decide preços e promoções:** o Natajhi. As promoções decididas ficam registradas em `Agentes/DelhiAgente-Marketing/agente-marketing/campanhas/` (em 2026: Pré Black Friday com 20% em 20/11 e Black Friday com até 30% off em todos os produtos em estoque, de 27 a 29/11), e o agente de marketing só as comunica, sem criar condições.
+
 **Participação de cada categoria no faturamento:** [PENDENTE DE VALIDAÇÃO]
+**Margem de contribuição (média):** ~17% nos produtos Delhi e ~11% nos outros produtos (Brayan, 01/12/2026). É uma média de todos os produtos, sem cálculo por produto; o frete é pago pelo cliente, com frete grátis nas compras acima de R$ 300 no site (Brayan, 03/12/2026). Se a margem já desconta imposto, embalagem e taxa de cartão e PIX: [PENDENTE DE VALIDAÇÃO].
 **Margens mínimas estabelecidas:** [PENDENTE DE VALIDAÇÃO]
+**Verba de Meta Ads:** R$ 500 por mês (Brayan, 03/12/2026). Uso e critérios em `Agentes/DelhiAgente-Marketing/processos/12-midia-paga.md`.
 
 ## Metas numéricas e restrições
 Não há metas numéricas formalizadas de faturamento, pedidos ou crescimento percentual. O objetivo é melhorar continuamente os resultados, sem números tratados como metas obrigatórias.
